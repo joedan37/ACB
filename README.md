@@ -18,7 +18,7 @@ Accuracy and support-weighted F1 are percentages on the test split. Each row rep
 
 For the five pretrained ACB checkpoints, please see the paper’s supplementary material. After the paper is published, we will post direct download links on this page.
 
-Place the `.pt` file for your experiment in `checkpoints/` using the filename listed above. The [model manifest](checkpoints.json) gives the SHA-256 digest for each file.
+Place each weight file in `./checkpoints/` relative to the repository root (for example, `./checkpoints/acb-cmn-iemocap.pt`).
 
 ## Environment
 
