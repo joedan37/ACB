@@ -14,8 +14,6 @@ Accuracy and support-weighted F1 are percentages on the test split. Each row rep
 | ECERC · IEMOCAP | 2007 | 1,623 | 71.47 | 71.73 | `acb-ecerc-iemocap.pt` |
 | ECERC · MELD | 0 | 2,610 | 67.16 | 66.06 | `acb-ecerc-meld.pt` |
 
-We reran all five released checkpoints on CPU with the original held-out features. The [verification reports](verification.json) give the unrounded scores, sample counts, history-selection statistics and checkpoint hashes for these runs.
-
 ### Get a checkpoint
 
 Use the asset for the experiment you want to run from **Releases → v1.0.0 → Assets**, or put the identically named file from the supplementary model download in `checkpoints/`. The [model manifest](checkpoints.json) records a SHA-256 digest for each file. From a clone on GitHub, the following command downloads one model from the release associated with that clone.
@@ -59,8 +57,6 @@ checkpoints/
   acb-<backbone>-<dataset>.pt
 ```
 
-On GRAM–IEMOCAP, ACB starts from a gated-memory stage followed by a cross-modal stage. This setting uses more training than the single-stage GRAM baseline. The ACB branch retains historical vectors in its buffer. The paper's selected-history payload measures the size of the vectors read for a target utterance. GPU memory consumption and end-to-end latency require separate measurements.
-
 ## Evaluate a released checkpoint
 
 After preparing the CMN features and obtaining its checkpoint, run this from the repository root:
@@ -75,8 +71,6 @@ For GRAM, also pass the official five-modality GRAM bundle. It supplies the froz
 python evaluate.py --experiment gram-iemocap --data-dir data --weights-dir checkpoints \
   --gram-pretrained pretrained_models/GRAM_pretrained_5modalities --device cpu
 ```
-
-Use `gram-meld` for the MELD checkpoint. For `ecerc-iemocap` and `ecerc-meld`, prepare the pinned ECERC code as described in its guide. Each run verifies the checkpoint digest, predicts test labels and computes metrics from those predictions. It also compares the mean available history, mean selected history and overall selection ratio with the original run. A successful run exits with status 0. It requires the correct test count, both scores within 0.005 percentage points of the table, and each history statistic within 0.0001 of its stored reference. Use `--output` to save the measured and reference values together.
 
 With all five assets and feature sets in place, run this in Bash to check every row and save one JSON report per experiment:
 
