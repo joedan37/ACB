@@ -30,7 +30,7 @@ python -m backbones.cmn.train --data-dir data --out runs/cmn-iemocap --device cu
 
 The run uses Adam at 0.001 for 10 epochs, logical batches of 512 and microbatches of 64. It selects `best.pt` by validation weighted F1, then evaluates the held-out test split and writes `results.json`. Supply an empty output directory. For a small forward and backward check, use `--smoke` and a separate output directory.
 
-To evaluate the released checkpoint, place `acb-cmn-iemocap.pt` in `checkpoints/` and run the following.
+To evaluate the CMN checkpoint from the paper’s supplementary material, place `acb-cmn-iemocap.pt` in `checkpoints/` and run the following.
 
 ```sh
 python evaluate.py --experiment cmn-iemocap --data-dir data --weights-dir checkpoints --device cpu

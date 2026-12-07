@@ -6,7 +6,7 @@ Adaptive Context Budgeting chooses how many earlier dialogue states to read for 
 
 Accuracy and support-weighted F1 are percentages on the test split. Each row represents one training seed. Use the corresponding feature preparation recipe for each backbone, even when two rows use the same dataset.
 
-| Experiment | Seed | Test utterances | Accuracy | Weighted F1 | Checkpoint asset |
+| Experiment | Seed | Test utterances | Accuracy | Weighted F1 | Checkpoint file |
 | --- | ---: | ---: | ---: | ---: | --- |
 | GRAM · IEMOCAP | 42 | 1,622 | 57.95 | 58.01 | `acb-gram-iemocap.pt` |
 | GRAM · MELD | 42 | 2,610 | 62.68 | 61.00 | `acb-gram-meld.pt` |
@@ -16,12 +16,9 @@ Accuracy and support-weighted F1 are percentages on the test split. Each row rep
 
 ### Get a checkpoint
 
-Use the asset for the experiment you want to run from **Releases → v1.0.0 → Assets**, or put the identically named file from the supplementary model download in `checkpoints/`. The [model manifest](checkpoints.json) records a SHA-256 digest for each file. From a clone on GitHub, the following command downloads one model from the release associated with that clone.
+For the five pretrained ACB checkpoints, please see the paper’s supplementary material. After the paper is published, we will post direct download links on this page.
 
-```bash
-mkdir -p checkpoints
-gh release download v1.0.0 --pattern acb-cmn-iemocap.pt --dir checkpoints
-```
+Place the `.pt` file for your experiment in `checkpoints/` using the filename listed above. The [model manifest](checkpoints.json) gives the SHA-256 digest for each file.
 
 ## Environment
 
@@ -57,7 +54,7 @@ checkpoints/
   acb-<backbone>-<dataset>.pt
 ```
 
-## Evaluate a released checkpoint
+## Evaluate a pretrained checkpoint
 
 After preparing the CMN features and obtaining its checkpoint, run this from the repository root:
 

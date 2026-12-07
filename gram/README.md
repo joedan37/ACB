@@ -85,4 +85,4 @@ The extraction script reports missing and undecodable videos in per-split audit 
 
 Training groups whole dialogues into batches of roughly 256 utterances and computes an utterance-weighted loss. It evaluates the held-out test split after restoring the best development checkpoint. The reference run selected epoch 5 and stopped after epoch 13. The checkpoint is `runs/gram-meld/acb/best.pt`. The label order is `anger, disgust, fear, joy, neutral, sadness, surprise`.
 
-See the [repository README](../README.md) for the release weights and the independent evaluator.
+Use the GRAM checkpoint for your dataset from the paper’s supplementary material. The [repository README](../README.md) gives the filename and evaluation command.

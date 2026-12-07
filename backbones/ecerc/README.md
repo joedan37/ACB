@@ -48,9 +48,9 @@ python -m backbones.ecerc.train --dataset MELD --data-dir data --out runs/ecerc-
 
 Both settings use weight decay 0.0002. The highest validation weighted F1 rounded to two decimal places determines `best.pt`. Training stops early once both the validation-loss and weighted-F1 patience counters expire. The script reloads the selected checkpoint, evaluates the held-out split and writes `result.json`. Supply an empty output directory. To run a small training-path check, add `--smoke` and choose a separate output directory.
 
-## Test the released weights
+## Test the pretrained weights
 
-Place `acb-ecerc-iemocap.pt` or `acb-ecerc-meld.pt` in `checkpoints/` and run the matching command.
+Find `acb-ecerc-iemocap.pt` or `acb-ecerc-meld.pt` in the paper’s supplementary material. Place the file in `checkpoints/` and run the matching command.
 
 ```sh
 python evaluate.py --experiment ecerc-iemocap --data-dir data --weights-dir checkpoints --device cpu
@@ -62,4 +62,4 @@ python evaluate.py --experiment ecerc-meld --data-dir data --weights-dir checkpo
 | IEMOCAP | 1,623 | 71.47 | 71.73 |
 | MELD | 2,610 | 67.16 | 66.06 |
 
-Each row describes one released checkpoint. The two evaluations use the ECERC feature splits, which can differ from other backbones on the same named dataset.
+Each row describes one pretrained checkpoint. The two evaluations use the ECERC feature splits, which can differ from other backbones on the same named dataset.
