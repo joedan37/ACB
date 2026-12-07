@@ -6,13 +6,13 @@ Adaptive Context Budgeting chooses how many earlier dialogue states to read for 
 
 Accuracy and support-weighted F1 are percentages on the test split. Each row represents one training seed. Use the corresponding feature preparation recipe for each backbone, even when two rows use the same dataset.
 
-| Experiment | Seed | Test utterances | Accuracy | Weighted F1 | Checkpoint file |
-| --- | ---: | ---: | ---: | ---: | --- |
-| GRAM · IEMOCAP | 42 | 1,622 | 57.95 | 58.01 | `acb-gram-iemocap.pt` |
-| GRAM · MELD | 42 | 2,610 | 62.68 | 61.00 | `acb-gram-meld.pt` |
-| CMN · IEMOCAP | 42 | 1,623 | 60.20 | 60.30 | `acb-cmn-iemocap.pt` |
-| ECERC · IEMOCAP | 2007 | 1,623 | 71.47 | 71.73 | `acb-ecerc-iemocap.pt` |
-| ECERC · MELD | 0 | 2,610 | 67.16 | 66.06 | `acb-ecerc-meld.pt` |
+| Experiment | Test utterances | Accuracy | Weighted F1 | Checkpoint file |
+| --- | ---: | ---: | ---: | --- |
+| GRAM · IEMOCAP | 1,622 | 57.95 | 58.01 | `acb-gram-iemocap.pt` |
+| GRAM · MELD | 2,610 | 62.68 | 61.00 | `acb-gram-meld.pt` |
+| CMN · IEMOCAP | 1,623 | 60.20 | 60.30 | `acb-cmn-iemocap.pt` |
+| ECERC · IEMOCAP | 1,623 | 71.47 | 71.73 | `acb-ecerc-iemocap.pt` |
+| ECERC · MELD | 2,610 | 67.16 | 66.06 | `acb-ecerc-meld.pt` |
 
 ### Get a checkpoint
 
