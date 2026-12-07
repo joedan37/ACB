@@ -1,0 +1,137 @@
+[
+  {
+    "experiment": "gram-iemocap",
+    "device": "cpu",
+    "checkpoint_sha256": "0ae0b02a2a8e14419426d0f6832712c95396d02f70a0179710308d261faf01d7",
+    "measured": {
+      "accuracy_pct": 57.95314311981201,
+      "weighted_f1_pct": 58.00914168357849,
+      "n_test": 1622
+    },
+    "reference": {
+      "accuracy_pct": 57.95,
+      "weighted_f1_pct": 58.01,
+      "n_test": 1622
+    },
+    "matches_rounded_table": true,
+    "history_selection": {
+      "average_available_history_turns": 43.40320591861899,
+      "average_retained_history_turns": 19.05055487053021,
+      "micro_context_retention_ratio": 0.43892045454545453
+    },
+    "history_reference": {
+      "average_available_history_turns": 43.40320591861899,
+      "average_retained_history_turns": 19.05055487053021,
+      "micro_context_retention_ratio": 0.43892045454545453
+    },
+    "matches_history_reference": true
+  },
+  {
+    "experiment": "gram-meld",
+    "device": "cpu",
+    "checkpoint_sha256": "ba32a4f5633c56ad6fae8e2a1fe25f75a31e87e255a00cb87a38e24d1a56ef5d",
+    "measured": {
+      "accuracy_pct": 62.6819908618927,
+      "weighted_f1_pct": 61.00420951843262,
+      "n_test": 2610
+    },
+    "reference": {
+      "accuracy_pct": 62.68,
+      "weighted_f1_pct": 61.0,
+      "n_test": 2610
+    },
+    "matches_rounded_table": true,
+    "history_selection": {
+      "average_available_history_turns": 5.904214559386973,
+      "average_retained_history_turns": 3.6528735632183906,
+      "micro_context_retention_ratio": 0.618689162881246
+    },
+    "history_reference": {
+      "average_available_history_turns": 5.904214559386973,
+      "average_retained_history_turns": 3.6528735632183906,
+      "micro_context_retention_ratio": 0.618689162881246
+    },
+    "matches_history_reference": true
+  },
+  {
+    "experiment": "cmn-iemocap",
+    "device": "cpu",
+    "checkpoint_sha256": "2a3cdc69bc8bc0c435103fef9888cce71ebb4c87607542f46098cbc2afd344bb",
+    "measured": {
+      "accuracy_pct": 60.19716574245225,
+      "weighted_f1_pct": 60.30331177950343,
+      "n_test": 1623
+    },
+    "reference": {
+      "accuracy_pct": 60.2,
+      "weighted_f1_pct": 60.3,
+      "n_test": 1623
+    },
+    "matches_rounded_table": true,
+    "history_selection": {
+      "average_available_history_turns": 28.77695655822754,
+      "average_retained_history_turns": 11.453481674194336,
+      "micro_context_retention_ratio": 0.3980087637901306
+    },
+    "history_reference": {
+      "average_available_history_turns": 28.77695655822754,
+      "average_retained_history_turns": 11.453481674194336,
+      "micro_context_retention_ratio": 0.3980087637901306
+    },
+    "matches_history_reference": true
+  },
+  {
+    "experiment": "ecerc-iemocap",
+    "device": "cpu",
+    "checkpoint_sha256": "77febea8bd6d26c9d70e58764b6fcf858b68429f4f52f70dc381bb35e7600c49",
+    "measured": {
+      "accuracy_pct": 71.47258163894024,
+      "weighted_f1_pct": 71.73239628613176,
+      "n_test": 1623
+    },
+    "reference": {
+      "accuracy_pct": 71.47,
+      "weighted_f1_pct": 71.73,
+      "n_test": 1623
+    },
+    "matches_rounded_table": true,
+    "history_selection": {
+      "average_available_history_turns": 28.56561922365989,
+      "average_retained_history_turns": 12.418977202711028,
+      "micro_context_retention_ratio": 0.4347525991113412
+    },
+    "history_reference": {
+      "average_available_history_turns": 28.56561922365989,
+      "average_retained_history_turns": 12.418977202711028,
+      "micro_context_retention_ratio": 0.4347525991113412
+    },
+    "matches_history_reference": true
+  },
+  {
+    "experiment": "ecerc-meld",
+    "device": "cpu",
+    "checkpoint_sha256": "317eae8c4d25e20812b006c0cfadd1bd100558eb3395f71027676f92640f3772",
+    "measured": {
+      "accuracy_pct": 67.16475095785441,
+      "weighted_f1_pct": 66.05847115253799,
+      "n_test": 2610
+    },
+    "reference": {
+      "accuracy_pct": 67.16,
+      "weighted_f1_pct": 66.06,
+      "n_test": 2610
+    },
+    "matches_rounded_table": true,
+    "history_selection": {
+      "average_available_history_turns": 5.904214559386973,
+      "average_retained_history_turns": 3.489272030651341,
+      "micro_context_retention_ratio": 0.590979883192732
+    },
+    "history_reference": {
+      "average_available_history_turns": 5.904214559386973,
+      "average_retained_history_turns": 3.489272030651341,
+      "micro_context_retention_ratio": 0.590979883192732
+    },
+    "matches_history_reference": true
+  }
+]
